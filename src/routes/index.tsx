@@ -260,14 +260,14 @@ function Home() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative overflow-hidden bg-white py-16 text-foreground">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,200,82,0.18),_transparent_25%),radial-gradient(circle_at_bottom_right,_rgba(255,122,162,0.18),_transparent_25%)]" />
-        <div className="absolute left-10 top-10 h-20 w-20 rounded-full border-4 border-pink-200 bg-pink-50/80" />
-        <div className="absolute right-16 top-16 h-14 w-14 rotate-12 rounded-[30%] border-4 border-yellow-200 bg-yellow-50/80" />
-        <div className="absolute bottom-10 left-1/4 h-3 w-3 rounded-full bg-pink-300" />
-        <div className="absolute bottom-16 right-1/4 h-3 w-3 rounded-full bg-yellow-300" />
-        <div className="absolute bottom-12 left-2/3 h-2 w-2 rounded-full bg-purple-300" />
-        <div className="relative mx-auto max-w-3xl rounded-[2rem] border border-pink-100 bg-white/90 px-6 py-12 shadow-[0_20px_60px_rgba(217,70,239,0.08)] sm:px-10">
+      <section className="relative overflow-hidden bg-[#f5efe3] py-16 text-foreground">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(176,132,71,0.20),_transparent_25%),radial-gradient(circle_at_bottom_right,_rgba(95,53,15,0.12),_transparent_25%)]" />
+        <div className="absolute left-10 top-10 h-20 w-20 rounded-full border-4 border-[#b08447] bg-[#e0dac2]/80" />
+        <div className="absolute right-16 top-16 h-14 w-14 rotate-12 rounded-[30%] border-4 border-[#7a6a40] bg-[#f5efe3]/80" />
+        <div className="absolute bottom-10 left-1/4 h-3 w-3 rounded-full bg-[#724c15]" />
+        <div className="absolute bottom-16 right-1/4 h-3 w-3 rounded-full bg-[#b08447]" />
+        <div className="absolute bottom-12 left-2/3 h-2 w-2 rounded-full bg-[#796541]" />
+        <div className="relative mx-auto max-w-3xl rounded-[2rem] border border-[#b08447]/50 bg-[#fffaf2]/90 px-6 py-12 shadow-[0_20px_60px_rgba(95,53,15,0.10)] sm:px-10">
           <h2 className="text-3xl font-extrabold sm:text-4xl">Ready to Make Your Party Unforgettable?</h2>
           <p className="mt-4 text-base text-muted-foreground">
             Choose your favourite style or let us create a custom look that matches your
@@ -277,7 +277,7 @@ function Home() {
             <Button asChild variant="default" size="xl">
               <Link to="/gallery">See Party Ideas</Link>
             </Button>
-            <Button asChild variant="outline" size="xl" className="border-pink-200 bg-white text-foreground">
+            <Button asChild variant="outline" size="xl" className="border-[#b08447] bg-[#fffaf2] text-foreground">
               <Link to="/custom-designs">Request a Custom Design</Link>
             </Button>
           </div>

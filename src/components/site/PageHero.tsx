@@ -10,16 +10,16 @@ interface Props {
 
 export function PageHero({ eyebrow, title, subtitle, children }: Props) {
   return (
-    <section className="relative overflow-hidden bg-white py-16 sm:py-20">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,200,82,0.18),_transparent_24%),radial-gradient(circle_at_bottom_right,_rgba(255,122,162,0.18),_transparent_24%)]" />
-      <div className="absolute left-10 top-10 h-20 w-20 rounded-full border-4 border-pink-200 bg-pink-50/80" />
-      <div className="absolute right-12 top-16 h-14 w-14 rotate-12 rounded-[30%] border-4 border-yellow-200 bg-yellow-50/80" />
-      <div className="absolute bottom-10 left-1/4 h-3 w-3 rounded-full bg-pink-300" />
-      <div className="absolute bottom-16 right-1/4 h-3 w-3 rounded-full bg-yellow-300" />
-      <div className="absolute bottom-12 left-2/3 h-2 w-2 rounded-full bg-purple-300" />
+    <section className="relative overflow-hidden bg-[#f5efe3] py-16 sm:py-20">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(176,132,71,0.20),_transparent_24%),radial-gradient(circle_at_bottom_right,_rgba(95,53,15,0.12),_transparent_24%)]" />
+      <div className="absolute left-10 top-10 h-20 w-20 rounded-full border-4 border-[#b08447] bg-[#e0dac2]/80" />
+      <div className="absolute right-12 top-16 h-14 w-14 rotate-12 rounded-[30%] border-4 border-[#7a6a40] bg-[#f5efe3]/80" />
+      <div className="absolute bottom-10 left-1/4 h-3 w-3 rounded-full bg-[#724c15]" />
+      <div className="absolute bottom-16 right-1/4 h-3 w-3 rounded-full bg-[#b08447]" />
+      <div className="absolute bottom-12 left-2/3 h-2 w-2 rounded-full bg-[#796541]" />
       <div className="relative mx-auto max-w-3xl px-4 text-center text-foreground sm:px-6">
         {eyebrow && (
-          <span className="inline-block rounded-full bg-pink-50 px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] text-foreground">
+          <span className="inline-block rounded-full bg-[#e0dac2] px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] text-foreground">
             {eyebrow}
           </span>
         )}

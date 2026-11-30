@@ -6,8 +6,7 @@
 
 /*
  * Design system — Sprout & Sparkle Events.
- * Playful party palette: sunshine yellow, party pink, grape purple,
- * sky blue and tangerine. All colours are oklch tokens.
+ * Warm event palette based on the Canva logo colours.
  */
 
 @theme inline {
@@ -66,96 +65,90 @@
 
 :root {
   --radius: 1.25rem;
-  --background: oklch(0.995 0.006 95);
-  --foreground: oklch(0.24 0.05 300);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.24 0.05 300);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.24 0.05 300);
+  --background: #f5efe3;
+  --foreground: #5f350f;
+  --card: #fffaf2;
+  --card-foreground: #5f350f;
+  --popover: #fffaf2;
+  --popover-foreground: #5f350f;
 
-  /* Brand blue for primary actions and buttons */
-  --primary: oklch(0.62 0.18 232);
-  --primary-foreground: oklch(0.99 0.01 232);
-
-  /* Sky blue */
-  --secondary: oklch(0.85 0.11 230);
-  --secondary-foreground: oklch(0.26 0.07 265);
-
-  --muted: oklch(0.965 0.012 300);
-  --muted-foreground: oklch(0.51 0.04 300);
-
-  /* Grape accent */
-  --accent: oklch(0.55 0.2 300);
-  --accent-foreground: oklch(0.99 0.01 300);
+  --primary: #5f350f;
+  --primary-foreground: #f5efe3;
+  --secondary: #e0dac2;
+  --secondary-foreground: #5f350f;
+  --muted: #e0dac2;
+  --muted-foreground: #796541;
+  --accent: #b08447;
+  --accent-foreground: #5f350f;
 
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.91 0.02 310);
-  --input: oklch(0.91 0.02 310);
-  --ring: oklch(0.62 0.18 232);
+  --border: #b08447;
+  --input: #b08447;
+  --ring: #724c15;
 
-  --sunshine: oklch(0.88 0.17 92);
-  --sunshine-foreground: oklch(0.28 0.07 60);
-  --grape: oklch(0.55 0.2 300);
-  --grape-foreground: oklch(0.99 0.01 300);
-  --sky: oklch(0.72 0.14 232);
-  --sky-foreground: oklch(0.99 0.01 232);
-  --tangerine: oklch(0.75 0.18 55);
-  --tangerine-foreground: oklch(0.25 0.07 55);
-  --mint: oklch(0.82 0.13 165);
+  --sunshine: #e0dac2;
+  --sunshine-foreground: #5f350f;
+  --grape: #796541;
+  --grape-foreground: #f5efe3;
+  --sky: #7a6a40;
+  --sky-foreground: #f5efe3;
+  --tangerine: #b08447;
+  --tangerine-foreground: #5f350f;
+  --mint: #e0dac2;
 
-  --chart-1: oklch(0.65 0.22 355);
-  --chart-2: oklch(0.72 0.14 232);
-  --chart-3: oklch(0.88 0.17 92);
-  --chart-4: oklch(0.55 0.2 300);
-  --chart-5: oklch(0.75 0.18 55);
+  --chart-1: #5f350f;
+  --chart-2: #b08447;
+  --chart-3: #724c15;
+  --chart-4: #7a6a40;
+  --chart-5: #796541;
 
-  --sidebar: oklch(0.99 0.01 320);
-  --sidebar-foreground: oklch(0.24 0.05 300);
-  --sidebar-primary: oklch(0.65 0.22 355);
-  --sidebar-primary-foreground: oklch(0.99 0.01 340);
-  --sidebar-accent: oklch(0.96 0.02 320);
-  --sidebar-accent-foreground: oklch(0.24 0.05 300);
-  --sidebar-border: oklch(0.91 0.02 310);
-  --sidebar-ring: oklch(0.65 0.22 355);
+  --sidebar: #f5efe3;
+  --sidebar-foreground: #5f350f;
+  --sidebar-primary: #724c15;
+  --sidebar-primary-foreground: #f5efe3;
+  --sidebar-accent: #e0dac2;
+  --sidebar-accent-foreground: #5f350f;
+  --sidebar-border: #b08447;
+  --sidebar-ring: #724c15;
 
   --gradient-party: linear-gradient(
     135deg,
-    oklch(0.65 0.22 355),
-    oklch(0.55 0.2 300) 45%,
-    oklch(0.72 0.14 232)
+    #5f350f,
+    #724c15 45%,
+    #b08447
   );
-  --gradient-sunny: linear-gradient(120deg, oklch(0.88 0.17 92), oklch(0.75 0.18 55));
-  --shadow-playful: 0 18px 40px -18px color-mix(in oklab, var(--grape) 45%, transparent);
-  --shadow-soft: 0 8px 24px -12px color-mix(in oklab, var(--grape) 35%, transparent);
+  --gradient-sunny: linear-gradient(120deg, #e0dac2, #b08447);
+  --shadow-playful: 0 18px 40px -18px color-mix(in oklab, #724c15 35%, transparent);
+  --shadow-soft: 0 8px 24px -12px color-mix(in oklab, #796541 28%, transparent);
 }
 
 .dark {
-  --background: oklch(0.19 0.04 300);
-  --foreground: oklch(0.97 0.01 320);
-  --card: oklch(0.24 0.05 300);
-  --card-foreground: oklch(0.97 0.01 320);
-  --popover: oklch(0.24 0.05 300);
-  --popover-foreground: oklch(0.97 0.01 320);
-  --primary: oklch(0.72 0.2 355);
-  --primary-foreground: oklch(0.18 0.04 340);
-  --secondary: oklch(0.35 0.08 265);
-  --secondary-foreground: oklch(0.97 0.01 320);
-  --muted: oklch(0.3 0.05 300);
-  --muted-foreground: oklch(0.75 0.03 300);
-  --accent: oklch(0.65 0.18 300);
-  --accent-foreground: oklch(0.16 0.04 300);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.72 0.2 355);
-  --sidebar: oklch(0.24 0.05 300);
-  --sidebar-foreground: oklch(0.97 0.01 320);
-  --sidebar-primary: oklch(0.72 0.2 355);
-  --sidebar-primary-foreground: oklch(0.18 0.04 340);
-  --sidebar-accent: oklch(0.3 0.05 300);
-  --sidebar-accent-foreground: oklch(0.97 0.01 320);
-  --sidebar-border: oklch(1 0 0 / 12%);
-  --sidebar-ring: oklch(0.72 0.2 355);
+  --background: #5f350f;
+  --foreground: #f5efe3;
+  --card: #724c15;
+  --card-foreground: #f5efe3;
+  --popover: #724c15;
+  --popover-foreground: #f5efe3;
+  --primary: #e0dac2;
+  --primary-foreground: #5f350f;
+  --secondary: #796541;
+  --secondary-foreground: #f5efe3;
+  --muted: #7a6a40;
+  --muted-foreground: #e0dac2;
+  --accent: #b08447;
+  --accent-foreground: #5f350f;
+  --border: rgb(176 132 71 / 45%);
+  --input: rgb(176 132 71 / 55%);
+  --ring: #e0dac2;
+  --sidebar: #724c15;
+  --sidebar-foreground: #f5efe3;
+  --sidebar-primary: #e0dac2;
+  --sidebar-primary-foreground: #5f350f;
+  --sidebar-accent: #796541;
+  --sidebar-accent-foreground: #f5efe3;
+  --sidebar-border: rgb(176 132 71 / 45%);
+  --sidebar-ring: #e0dac2;
 }
 
 @layer base {
