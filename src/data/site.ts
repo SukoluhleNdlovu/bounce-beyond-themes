@@ -5,8 +5,8 @@
 export const site = {
   name: "Sprout & Sparkle Events",
   tagline: "Jumping Castle Hire & Custom Party Designs",
-  phone: "+27 82 000 0000",
-  phoneHref: "tel:+27820000000",
+  phone: "074 909 9030",
+  phoneHref: "tel:+27749099030",
   whatsapp: "0749099030",
   whatsappMessage: "Hi! I'd like to enquire about hiring a jumping castle.",
   email: "hello@sproutandsparkleevents.co.za",
