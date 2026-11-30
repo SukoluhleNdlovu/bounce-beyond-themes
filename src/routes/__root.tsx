@@ -15,7 +15,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Toaster } from "@/components/ui/sonner";
-import logoImage from "@/assets/lulu_jump logo.png";
+import logoImage from "@/assets/Spark & Sparkle Events Logo (2).png";
 
 function NotFoundComponent() {
   return (
@@ -82,13 +82,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "LULU JUMPS EVENTS" },
+      { title: "SPROUT & SPARKLE EVENTS" },
       {
         name: "description",
         content:
           "Jumping castle hire for birthdays, kids parties and events — plus custom castle designs made to match your party theme. Delivery and setup included.",
       },
-      { name: "author", content: "Lulu Jump" },
+      { name: "author", content: "Sprout & Sparkle Events" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

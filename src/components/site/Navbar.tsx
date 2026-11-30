@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { navLinks, site } from "@/data/site";
-import logoImage from "@/assets/lulu_jump logo.png";
+import logoImage from "@/assets/Spark & Sparkle Events Logo (2).png";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -15,8 +15,8 @@ export function Navbar() {
         className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
       >
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <img src={logoImage} alt="Lulu Jump logo" className="h-9 w-9 rounded-full object-cover" />
-          <span className="font-display text-lg font-bold leading-none sm:text-xl">Lulu Jumps</span>
+          <img src={logoImage} alt={`${site.name} logo`} className="h-9 w-9 rounded-full object-cover" />
+          <span className="font-display text-lg font-bold leading-none sm:text-xl">{site.name}</span>
         </Link>
 
         <ul className="hidden items-center gap-1 xl:flex">

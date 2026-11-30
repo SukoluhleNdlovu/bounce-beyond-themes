@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { castles } from "@/data/castles";
 import { themes } from "@/data/content";
+import { site } from "@/data/site";
 
 const eventTypes = [
   "Birthday Party",
@@ -25,7 +26,34 @@ export function BookingForm({ defaultCastle }: { defaultCastle?: string | undefi
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // Placeholder submit — connect to email/backend when the business is ready.
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const selectedCastle = castles.find((castle) => castle.slug === formData.get("castle"));
+
+    const details = [
+      ["Full name", formData.get("name")],
+      ["Email", formData.get("email")],
+      ["Phone number", formData.get("phone")],
+      ["Event date", formData.get("date")],
+      ["Event type", formData.get("eventType")],
+      ["Start time", formData.get("start")],
+      ["End time", formData.get("end")],
+      ["Event location", formData.get("location")],
+      ["Number of children", formData.get("children")],
+      ["Jumping castle", selectedCastle?.name ?? formData.get("castle")],
+      ["Theme type", formData.get("themeType")],
+      ["Preferred theme", formData.get("preferredTheme")],
+      ["Additional notes", formData.get("notes")],
+    ]
+      .map(([label, value]) => `${label}: ${value || "Not provided"}`)
+      .join("\n");
+
+    const subject = `New booking request - ${formData.get("name") || "Customer"}`;
+    window.location.href = `mailto:${site.bookingEmail}?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(details)}`;
+
     setSubmitted(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -36,8 +64,9 @@ export function BookingForm({ defaultCastle }: { defaultCastle?: string | undefi
         <PartyPopper className="mx-auto h-12 w-12 text-primary" />
         <h2 className="mt-4 text-2xl font-bold">Thank you!</h2>
         <p className="mx-auto mt-3 max-w-md text-muted-foreground">
-          We've received your booking request and will contact you shortly to confirm availability
-          and details. This is an enquiry — your booking is only confirmed once our team replies.
+          Your email application should have opened with the booking details ready to send to
+          {" "}{site.bookingEmail}. Send the email to complete your enquiry. Your booking is only
+          confirmed once our team replies.
         </p>
         <Button className="mt-6" variant="outline" onClick={() => setSubmitted(false)}>
           Send another request

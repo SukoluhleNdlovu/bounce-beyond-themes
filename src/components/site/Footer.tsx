@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { navLinks, site, whatsappLink } from "@/data/site";
-import logoImage from "@/assets/lulu_jump logo.png";
+import logoImage from "@/assets/Spark & Sparkle Events Logo (2).png";
 
 export function Footer() {
   return (
@@ -11,10 +11,10 @@ export function Footer() {
           <div className="flex items-center gap-2">
             <img
               src={logoImage}
-              alt="Lulu Jump logo"
+              alt={`${site.name} logo`}
               className="h-9 w-9 rounded-full object-cover"
             />
-            <span className="font-display text-xl font-bold">Lulu Jumps</span>
+            <span className="font-display text-xl font-bold">{site.name}</span>
           </div>
           <p className="mt-3 max-w-sm text-sm text-muted-foreground">
             {site.tagline}. Fun, safe and colourful jumping castles for birthdays, kids parties,

@@ -3,13 +3,14 @@
  * business details. Everything on the site reads from here.
  */
 export const site = {
-  name: "Lulu Jumps",
+  name: "Sprout & Sparkle Events",
   tagline: "Jumping Castle Hire & Custom Party Designs",
   phone: "+27 82 000 0000",
   phoneHref: "tel:+27820000000",
   whatsapp: "27820000000",
   whatsappMessage: "Hi! I'd like to enquire about hiring a jumping castle.",
-  email: "hello@lulujump.co.za",
+  email: "hello@sproutandsparkleevents.co.za",
+  bookingEmail: "bookings@sproutandsparkleevents.co.za",
   area: "Gauteng",
   hours: "Mon – Sun, 07:00 – 19:00",
 };

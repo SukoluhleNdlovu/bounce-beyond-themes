@@ -13,7 +13,7 @@ import unicornTheme from "@/assets/unicorn theme.jpg";
 export const Route = createFileRoute("/custom-designs")({
   head: () => ({
     meta: [
-      { title: "Custom Jumping Castle Designs for Any Party Theme | Lulu Jumps" },
+      { title: "Custom Jumping Castle Designs for Any Party Theme | Sprout & Sparkle Events" },
       {
         name: "description",
         content:

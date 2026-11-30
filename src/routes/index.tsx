@@ -16,7 +16,7 @@ import { themes, steps } from "@/data/content";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "LULU JUMPS EVENTS" },
+      { title: "SPROUT & SPARKLE EVENTS" },
       {
         name: "description",
         content:
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "LULU JUMPS EVENTS",
+        content: "SPROUT & SPARKLE EVENTS",
       },
       {
         property: "og:description",

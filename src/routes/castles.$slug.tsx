@@ -13,11 +13,11 @@ export const Route = createFileRoute("/castles/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Castle not found | Lulu Jumps" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Castle not found | Sprout & Sparkle Events" }, { name: "robots", content: "noindex" }],
       };
     }
     const { castle } = loaderData;
-    const title = `${castle.name} — Jumping Castle Hire | Lulu Jumps`;
+    const title = `${castle.name} — Jumping Castle Hire | Sprout & Sparkle Events`;
     return {
       meta: [
         { title },
