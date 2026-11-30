@@ -10,7 +10,7 @@ interface Props {
 
 export function PageHero({ eyebrow, title, subtitle, children }: Props) {
   return (
-    <section className="relative overflow-hidden bg-[#f5efe3] py-16 sm:py-20">
+    <section className="relative overflow-hidden bg-white py-16 sm:py-20">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(176,132,71,0.20),_transparent_24%),radial-gradient(circle_at_bottom_right,_rgba(95,53,15,0.12),_transparent_24%)]" />
       <div className="absolute left-10 top-10 h-20 w-20 rounded-full border-4 border-[#b08447] bg-[#e0dac2]/80" />
       <div className="absolute right-12 top-16 h-14 w-14 rotate-12 rounded-[30%] border-4 border-[#7a6a40] bg-[#f5efe3]/80" />

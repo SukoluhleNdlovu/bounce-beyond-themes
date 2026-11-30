@@ -15,7 +15,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Toaster } from "@/components/ui/sonner";
-import logoImage from "@/assets/Spark & Sparkle Events Logo (2).png";
+import faviconImage from "@/assets/Spark & Sparkle Events Logo (1).png";
 
 function NotFoundComponent() {
   return (
@@ -100,7 +100,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap",
       },
-      { rel: "icon", href: logoImage, type: "image/png" },
+      { rel: "icon", href: faviconImage, type: "image/png" },
     ],
   }),
   shellComponent: RootShell,

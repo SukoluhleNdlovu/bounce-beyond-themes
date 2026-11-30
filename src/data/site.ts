@@ -9,7 +9,7 @@ export const site = {
   phoneHref: "tel:+27749099030",
   whatsapp: "0749099030",
   whatsappMessage: "Hi! I'd like to enquire about hiring a jumping castle.",
-  email: "hello@sproutandsparkleevents.co.za",
+  email: "info@sproutandsparkleevents.co.za",
   bookingEmail: "bookings@sproutandsparkleevents.co.za",
   area: "Gauteng",
   hours: "Mon – Sun, 08:00 – 19:00",
