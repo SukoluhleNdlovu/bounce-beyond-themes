@@ -1,4 +1,4 @@
-# Bounce Beyond
+# Sprout & Sparkle Events
 
 ## Build a Modern Jumping Castle Rental Website
 
